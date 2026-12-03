@@ -10,7 +10,8 @@ public interface LunaCloudConfig extends Config
     @ConfigItem(
         keyName = "endpoint",
         name = "Cloud event endpoint",
-        description = "HTTPS URL ending in /events/loot; also used for target signals"
+        description = "HTTPS URL ending in /events/loot; also used for target signals",
+        warning = "This feature submits your IP address to a 3rd-party server not controlled or verified by RuneLite developers"
     )
     default String endpoint()
     {
