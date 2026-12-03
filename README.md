@@ -21,7 +21,8 @@ shared secret private and do not commit it to this repository.
 When configured, the plugin sends an event ID and NPC name for target updates.
 Loot events also include item names and quantities. Requests are sent over
 HTTPS. The plugin does not capture or upload game video, screen contents, or
-chat messages.
+chat messages. As with any HTTPS request, the Worker can also see your IP
+address.
 
 The plugin requires the Luna Cloud Worker to be deployed and configured
 separately. This source repository does not contain Worker credentials.
